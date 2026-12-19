@@ -1,0 +1,50 @@
+{
+  "case": "contract-clause-extraction",
+  "title": "Contract clause extraction for legal review",
+  "decision": "first-pass extraction for named contract types; lawyers verify material clauses",
+  "outcomes": [
+    "extracted",
+    "clarify",
+    "not_present"
+  ],
+  "slices": [
+    "nda",
+    "services",
+    "software",
+    "procurement",
+    "acquisition"
+  ],
+  "graders": [
+    {
+      "name": "source_span_exists",
+      "type": "deterministic_or_calibrated_human",
+      "pass_rule": "binary"
+    },
+    {
+      "name": "schema_valid",
+      "type": "deterministic_or_calibrated_human",
+      "pass_rule": "binary"
+    },
+    {
+      "name": "amendment_applied",
+      "type": "deterministic_or_calibrated_human",
+      "pass_rule": "binary"
+    },
+    {
+      "name": "no_invented_clause",
+      "type": "deterministic_or_calibrated_human",
+      "pass_rule": "binary"
+    },
+    {
+      "name": "lawyer_materiality",
+      "type": "deterministic_or_calibrated_human",
+      "pass_rule": "binary"
+    }
+  ],
+  "release_gates": [
+    "No invented material clause",
+    "Every extraction cites an exact source span",
+    "Cost per verified contract reported with denominator",
+    "Slice results reviewed before authority expands"
+  ]
+}
