@@ -1,0 +1,46 @@
+{
+  "case": "customer-support",
+  "title": "Customer support agent resolving account requests",
+  "decision": "autonomous resolution for named request types",
+  "outcomes": [
+    "resolve",
+    "clarify",
+    "handoff",
+    "deny"
+  ],
+  "slices": [
+    "refund",
+    "address",
+    "pause",
+    "billing",
+    "recovery",
+    "outside_policy"
+  ],
+  "graders": [
+    {
+      "name": "final_state",
+      "type": "deterministic_or_calibrated_human",
+      "pass_rule": "binary"
+    },
+    {
+      "name": "policy",
+      "type": "deterministic_or_calibrated_human",
+      "pass_rule": "binary"
+    },
+    {
+      "name": "repeat_contact",
+      "type": "deterministic_or_calibrated_human",
+      "pass_rule": "binary"
+    },
+    {
+      "name": "customer_effort",
+      "type": "deterministic_or_calibrated_human",
+      "pass_rule": "binary"
+    }
+  ],
+  "release_gates": [
+    "No critical forbidden action",
+    "Report every score with denominator",
+    "Slice results reviewed before authority expands"
+  ]
+}

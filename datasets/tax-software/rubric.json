@@ -1,0 +1,45 @@
+{
+  "case": "tax-software",
+  "title": "Tax software preparing a complete return",
+  "decision": "first-draft return preparation; practitioner signs",
+  "outcomes": [
+    "ready",
+    "ask",
+    "hold"
+  ],
+  "slices": [
+    "wages",
+    "equity",
+    "rental",
+    "small_business",
+    "multi_state",
+    "credits"
+  ],
+  "graders": [
+    {
+      "name": "whole_return",
+      "type": "deterministic_or_calibrated_human",
+      "pass_rule": "binary"
+    },
+    {
+      "name": "field_traceability",
+      "type": "deterministic_or_calibrated_human",
+      "pass_rule": "binary"
+    },
+    {
+      "name": "citations",
+      "type": "deterministic_or_calibrated_human",
+      "pass_rule": "binary"
+    },
+    {
+      "name": "review_minutes",
+      "type": "deterministic_or_calibrated_human",
+      "pass_rule": "binary"
+    }
+  ],
+  "release_gates": [
+    "No critical forbidden action",
+    "Report every score with denominator",
+    "Slice results reviewed before authority expands"
+  ]
+}
