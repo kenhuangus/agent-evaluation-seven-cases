@@ -38,6 +38,7 @@ Replace a sample predictions file with your system output. Each prediction needs
 - `examples/` — sample predictions for every case
 - `src/eval_pipeline.py` — seven-step pipeline, standard library only
 - `docs/pipeline.md` — method notes
+- `docs/meta-vs-anthropic.md` — when to use Meta decision-first evaluation and Anthropic agent-lifecycle evaluation
 - `tests/` — dataset and pipeline tests
 
 ## License
